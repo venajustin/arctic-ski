@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d0bi6tfgbyjh5"
+path="res://.godot/imported/lump.obj-8a8af0899f890bf31102d322b6081cb5.mesh"
+
+[deps]
+
+files=["res://.godot/imported/lump.obj-8a8af0899f890bf31102d322b6081cb5.mesh"]
+
+source_file="res://assets/obj/lump.obj"
+dest_files=["res://.godot/imported/lump.obj-8a8af0899f890bf31102d322b6081cb5.mesh", "res://.godot/imported/lump.obj-8a8af0899f890bf31102d322b6081cb5.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

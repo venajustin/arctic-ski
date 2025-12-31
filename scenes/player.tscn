@@ -1,0 +1,58 @@
+[gd_scene load_steps=7 format=3 uid="uid://dmbhidys7og0v"]
+
+[ext_resource type="ArrayMesh" uid="uid://bdtrygqirdfex" path="res://assets/obj/penguin.obj" id="1_f434o"]
+[ext_resource type="Material" uid="uid://dyb4k1iijx7ub" path="res://assets/mat/passthrough_debug.tres" id="2_ip3kt"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_sufge"]
+radius = 0.617292
+height = 2.8528
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xy6jt"]
+size = Vector3(0.7146, 0.0703125, 2.76636)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_7yykt"]
+top_radius = 0.0
+bottom_radius = 1.0
+height = 0.4
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_2u0qp"]
+top_radius = 0.3
+bottom_radius = 0.3
+
+[node name="Penguin" type="CharacterBody3D"]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0)
+
+[node name="Penguin" type="MeshInstance3D" parent="."]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -0.00689696, 1.4, 0.18661)
+mesh = ExtResource("1_f434o")
+
+[node name="BodyCollider" type="CollisionShape3D" parent="."]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -0.00689697, 1.64714, 0.07401)
+shape = SubResource("CapsuleShape3D_sufge")
+
+[node name="SkiCollider" type="CollisionShape3D" parent="."]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.00689695, 0.0419922, -0.18661)
+shape = SubResource("BoxShape3D_xy6jt")
+
+[node name="HeadPivot" type="Marker3D" parent="."]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -0.00689697, 2.8, 0.07401)
+
+[node name="CameraPivot" type="Marker3D" parent="HeadPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6.51315)
+
+[node name="Camera3D" type="Camera3D" parent="HeadPivot/CameraPivot"]
+transform = Transform3D(-1, 0, 8.9407e-08, 0, 1, 0, -8.9407e-08, 0, -1, 0, 0, 0)
+
+[node name="DebugSlopePointer" type="Marker3D" parent="."]
+transform = Transform3D(0.999997, 0.00181295, -0.00136175, -0.00183486, 0.999866, -0.0162643, 0.00133208, 0.0162668, 0.999867, 0, 0, 0)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="DebugSlopePointer"]
+transform = Transform3D(0.999995, 0.00122389, -0.00317461, 0.00317461, 8.78051e-06, 0.999995, 0.000451287, -2.71205, 1.80304e-06, 0.00190163, -0.0800869, -3.84791)
+material_override = ExtResource("2_ip3kt")
+mesh = SubResource("CylinderMesh_7yykt")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="DebugSlopePointer"]
+transform = Transform3D(0.999995, 0.000743179, -0.00317461, 0.00317461, 5.34207e-06, 0.999996, 0.000451287, -1.64683, 1.80118e-06, 0.000914389, -0.0800937, -1.66026)
+material_override = ExtResource("2_ip3kt")
+mesh = SubResource("CylinderMesh_2u0qp")
+skeleton = NodePath("../..")

@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d2habgj1kuk17"
+path="res://.godot/imported/test_hill.obj-59a2bedb564167d2c27ddfc86b906ebf.mesh"
+
+[deps]
+
+files=["res://.godot/imported/test_hill.obj-59a2bedb564167d2c27ddfc86b906ebf.mesh"]
+
+source_file="res://assets/obj/test_hill.obj"
+dest_files=["res://.godot/imported/test_hill.obj-59a2bedb564167d2c27ddfc86b906ebf.mesh", "res://.godot/imported/test_hill.obj-59a2bedb564167d2c27ddfc86b906ebf.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false
